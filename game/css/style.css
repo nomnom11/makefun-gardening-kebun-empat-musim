@@ -1,0 +1,41 @@
+/* style.css — gaya halaman di sekitar canvas game.
+   Satu tugas: layout halaman + canvas (semua UI game digambar di canvas). */
+* { box-sizing: border-box; }
+
+html, body {
+  margin: 0;
+  padding: 0;
+  background: #2e4a22;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+}
+
+.wrap {
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 10px;
+  text-align: center;
+}
+
+#game {
+  display: block;
+  width: 1280px;
+  max-width: 100%;
+  height: auto;
+  margin: 0 auto;
+  border: 4px solid #5b3a1a;
+  border-radius: 12px;
+  background: #8fce6e;
+  cursor: pointer;
+  outline: none;
+}
+
+#game:focus {
+  border-color: #ffd23f;
+}
+
+.hint {
+  color: #e8f5d8;
+  font-size: 14px;
+  line-height: 1.5;
+  margin: 10px 0 0;
+}
